@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lead Score Demo - Salesforce</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{font-family:'Inter',sans-serif;background:#0a0c10;color:#e2e5f0;min-height:100vh;display:flex;align-items:center;justify-content:center}
+        .container{max-width:900px;width:100%;padding:32px}
+        .badge{display:inline-flex;align-items:center;gap:8px;background:rgba(99,102,241,.1);border:1px solid rgba(99,102,241,.3);border-radius:100px;padding:6px 16px;font-size:12px;font-weight:600;color:#818cf8;margin-bottom:20px;letter-spacing:.5px}
+        h1{font-size:28px;font-weight:800;letter-spacing:-.5px;background:linear-gradient(135deg,#fff,#818cf8);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+        .sub{color:#7a7f95;font-size:14px;margin-bottom:32px}
+        .player{background:#12151e;border:1px solid #252a3a;border-radius:16px;overflow:hidden}
+        .player-bar{display:flex;align-items:center;gap:8px;padding:12px 16px;background:#1a1e2e;border-bottom:1px solid #252a3a}
+        .dot{width:10px;height:10px;border-radius:50%}
+        .player-title{font-size:12px;color:#7a7f95;margin-left:8px}
+        video{width:100%;display:block;background:#000}
+        .info{padding:24px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+        .info-item{text-align:center}
+        .info-label{font-size:11px;color:#7a7f95;text-transform:uppercase;letter-spacing:.5px;margin-bottom:4px}
+        .info-value{font-size:14px;font-weight:600}
+        .footer{text-align:center;padding:24px;color:#7a7f95;font-size:12px;margin-top:20px}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div style="text-align:center">
+            <div class="badge">Salesforce Demo</div>
+            <h1>Lead Score Field — Change Workflow</h1>
+            <p class="sub">Opening a Lead, editing Lead Score, saving — with automated email notification</p>
+        </div>
+        <div class="player">
+            <div class="player-bar">
+                <div class="dot" style="background:#ef4444"></div>
+                <div class="dot" style="background:#f59e0b"></div>
+                <div class="dot" style="background:#22c55e"></div>
+                <span class="player-title">Salesforce Lightning — Lead Score Demo</span>
+            </div>
+            <video controls autoplay>
+                <source src="lead_score_final.mp4" type="video/mp4">
+            </video>
+            <div class="info">
+                <div class="info-item">
+                    <div class="info-label">Field</div>
+                    <div class="info-value">Lead_Score__c</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Type</div>
+                    <div class="info-value">Picklist (1-5)</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Trigger</div>
+                    <div class="info-value">Email on Change</div>
+                </div>
+            </div>
+        </div>
+        <div class="footer">Built with Claude Code &bull; Narrated by ElevenLabs AI &bull; Deployed on Cloudflare Pages</div>
+    </div>
+</body>
+</html>

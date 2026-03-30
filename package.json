@@ -1,0 +1,18 @@
+{
+  "name": "salesforce-video-automation",
+  "version": "1.0.0",
+  "description": "Automated Salesforce screen recording with AI voice narration, subtitles, and Cloudflare deployment",
+  "scripts": {
+    "verify": "node scripts/verify-steps.js",
+    "record": "node scripts/record.js",
+    "voice": "node scripts/generate-voice.js",
+    "deploy": "node scripts/deploy.js"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.2.0",
+    "puppeteer-core": "^24.0.0",
+    "puppeteer-screen-recorder": "^3.0.0"
+  },
+  "author": "Maksym Soloviov",
+  "license": "MIT"
+}

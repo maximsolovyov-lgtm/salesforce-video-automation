@@ -1,0 +1,39 @@
+1
+00:00:01,000 --> 00:00:05,000
+The Lead Score field is a critical component
+of any modern sales process.
+
+2
+00:00:05,000 --> 00:00:09,500
+It allows sales teams to quickly prioritize leads
+on a scale from one to five.
+
+3
+00:00:10,000 --> 00:00:14,500
+Here we open a Lead record in Salesforce
+and navigate to the Details tab.
+
+4
+00:00:14,500 --> 00:00:19,000
+The Lead Score field is visible
+in the Lead Information section.
+
+5
+00:00:19,000 --> 00:00:24,000
+Now we click the edit button to change the score
+and open the picklist dropdown.
+
+6
+00:00:24,000 --> 00:00:30,000
+We select a new value — moving this lead
+from score 3 to score 4, indicating increased engagement.
+
+7
+00:00:30,000 --> 00:00:37,000
+After saving, Salesforce automatically triggers
+an email notification to the sales manager.
+
+8
+00:00:37,000 --> 00:00:44,000
+This ensures complete visibility and accountability
+across the entire sales pipeline.
