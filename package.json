@@ -6,7 +6,8 @@
     "verify": "node scripts/verify-steps.js",
     "record": "node scripts/record.js",
     "voice": "node scripts/generate-voice.js",
-    "deploy": "node scripts/deploy.js"
+    "deploy": "node scripts/deploy.js",
+    "audit": "node scripts/audit-org.js"
   },
   "dependencies": {
     "ffmpeg-static": "^5.2.0",
